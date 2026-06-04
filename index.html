@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Daily Gold Dashboard</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='28' fill='%23c8a24a'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-size='30' font-family='Arial' fill='%2318202b'%3EG%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="./public/styles.css">
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Daily Gold Dashboard</p>
+          <h1>今日黄金参考价</h1>
+        </div>
+        <div class="formula">人民币/克 = XAU/USD × USD/CNY ÷ 31.1034768</div>
+      </section>
+
+      <section id="empty-state" class="empty" hidden>
+        <p id="empty-message">暂无金价数据。</p>
+      </section>
+
+      <div id="dashboard" hidden>
+        <section class="summary-grid">
+          <article class="price-panel">
+            <div class="panel-label">人民币每克</div>
+            <div id="cny-per-gram" class="main-price">--</div>
+            <div class="price-meta">
+              <span id="price-date">--</span>
+              <span id="daily-delta" class="delta">--</span>
+              <span id="data-status" class="status-pill">--</span>
+            </div>
+            <p>更新时间：<span id="updated-at">--</span></p>
+            <p id="status-detail" class="status-detail">--</p>
+          </article>
+
+          <article class="breakdown-panel">
+            <div>
+              <span class="panel-label">国际金价</span>
+              <strong id="xau-usd">--</strong>
+              <small>XAU/USD 每金衡盎司</small>
+            </div>
+            <div>
+              <span class="panel-label">美元人民币</span>
+              <strong id="usd-cny">--</strong>
+              <small>USD/CNY 日频汇率</small>
+            </div>
+          </article>
+        </section>
+
+        <section class="chart-grid">
+          <article>
+            <div class="section-heading">
+              <h2>近 30 天</h2>
+              <span>人民币/克</span>
+            </div>
+            <canvas id="trend-30" width="760" height="280"></canvas>
+          </article>
+          <article>
+            <div class="section-heading">
+              <h2>近 90 天</h2>
+              <span>人民币/克</span>
+            </div>
+            <canvas id="trend-90" width="760" height="280"></canvas>
+          </article>
+        </section>
+
+        <section class="details">
+          <div class="section-heading">
+            <h2>国内品牌金价排行</h2>
+            <span>品牌足金参考</span>
+          </div>
+          <p class="section-note">
+            更新时间：<span id="domestic-updated-at">--</span>，
+            来源：<span id="domestic-source">--</span>。品牌价常含溢价，不等同上海金交所基础金价。
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>排名</th>
+                  <th>品牌/渠道</th>
+                  <th>零售价/克</th>
+                  <th>回收价/克</th>
+                  <th>备注</th>
+                </tr>
+              </thead>
+              <tbody id="domestic-prices-body"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="buying-guide">
+          <div class="section-heading">
+            <h2>购买金饰技巧</h2>
+            <span>进店前先看一遍</span>
+          </div>
+          <div id="buying-guide-sections" class="guide-grid"></div>
+        </section>
+
+        <section class="details">
+          <div class="section-heading">
+            <h2>历史记录</h2>
+            <span>按日期倒序</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>日期</th>
+                  <th>人民币/克</th>
+                  <th>XAU/USD</th>
+                  <th>USD/CNY</th>
+                </tr>
+              </thead>
+              <tbody id="history-body"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="sources">
+          <h2>数据来源</h2>
+          <p>金价：<span id="gold-source">--</span></p>
+          <p>汇率：<span id="fx-source">--</span></p>
+          <p>仅作个人参考，不构成投资、交易或珠宝门店报价。</p>
+        </section>
+      </div>
+    </main>
+
+    <script type="module" src="./public/app.js"></script>
+  </body>
+</html>

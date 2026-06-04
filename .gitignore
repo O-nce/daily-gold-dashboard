@@ -1,0 +1,6 @@
+.DS_Store
+node_modules/
+.superpowers/
+.playwright-mcp/
+daily-gold-dashboard.png
+logs/

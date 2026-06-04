@@ -1,0 +1,14 @@
+{
+  "name": "daily-gold-dashboard",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "update:prices": "node scripts/update-prices.js",
+    "update:domestic": "node scripts/update-domestic-prices.js",
+    "print:launchd": "node scripts/print-launchd-plist.js",
+    "serve": "node scripts/serve.js"
+  },
+  "devDependencies": {}
+}

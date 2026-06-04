@@ -1,0 +1,63 @@
+{
+  "updatedAt": "2026-06-04",
+  "source": "https://precious.smm.cn/gold-price",
+  "records": [
+    {
+      "brand": "老庙黄金",
+      "product": "黄金",
+      "sellPrice": 1361,
+      "updatedAt": "2026-06-04",
+      "note": "金店挂牌价，工费另计"
+    },
+    {
+      "brand": "周大福",
+      "product": "工艺品黄金",
+      "sellPrice": 1360,
+      "recyclePrice": 945,
+      "updatedAt": "2026-06-04",
+      "note": "金店挂牌价，工费另计"
+    },
+    {
+      "brand": "谢瑞麟",
+      "product": "黄金",
+      "sellPrice": 1360,
+      "updatedAt": "2026-06-04",
+      "note": "金店挂牌价，工费另计"
+    },
+    {
+      "brand": "潮宏基",
+      "product": "黄金",
+      "sellPrice": 1360,
+      "updatedAt": "2026-06-04",
+      "note": "金店挂牌价，工费另计"
+    },
+    {
+      "brand": "六福珠宝",
+      "product": "黄金",
+      "sellPrice": 1357,
+      "updatedAt": "2026-06-04",
+      "note": "金店挂牌价，工费另计"
+    },
+    {
+      "brand": "老凤祥",
+      "product": "黄金",
+      "sellPrice": 1356,
+      "updatedAt": "2026-06-04",
+      "note": "金店挂牌价，工费另计"
+    },
+    {
+      "brand": "周生生",
+      "product": "黄金",
+      "sellPrice": 1355,
+      "updatedAt": "2026-06-04",
+      "note": "金店挂牌价，工费另计"
+    },
+    {
+      "brand": "菜百首饰",
+      "product": "足金",
+      "sellPrice": 1348,
+      "updatedAt": "2026-06-04",
+      "note": "金店挂牌价，工费另计"
+    }
+  ]
+}

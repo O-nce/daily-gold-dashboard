@@ -1,0 +1,52 @@
+{
+  "records": [
+    {
+      "date": "2026-06-01",
+      "xauUsd": 2350,
+      "usdCny": 7.16,
+      "cnyPerGram": 540.8,
+      "updatedAt": "2026-06-01T08:00:00.000Z",
+      "sources": {
+        "gold": "sample",
+        "fx": "sample"
+      },
+      "status": "ok"
+    },
+    {
+      "date": "2026-06-02",
+      "xauUsd": 2360,
+      "usdCny": 7.17,
+      "cnyPerGram": 543.96,
+      "updatedAt": "2026-06-02T08:00:00.000Z",
+      "sources": {
+        "gold": "sample",
+        "fx": "sample"
+      },
+      "status": "ok"
+    },
+    {
+      "date": "2026-06-03",
+      "xauUsd": 2380,
+      "usdCny": 7.18,
+      "cnyPerGram": 549.27,
+      "updatedAt": "2026-06-03T08:00:00.000Z",
+      "sources": {
+        "gold": "sample",
+        "fx": "sample"
+      },
+      "status": "ok"
+    },
+    {
+      "date": "2026-06-04",
+      "xauUsd": 4461.87,
+      "usdCny": 7.2,
+      "cnyPerGram": 974.3,
+      "updatedAt": "2026-06-04T08:20:47.590Z",
+      "sources": {
+        "gold": "https://gold.tlflow.cn/",
+        "fx": "https://gold.tlflow.cn/"
+      },
+      "status": "ok"
+    }
+  ]
+}
